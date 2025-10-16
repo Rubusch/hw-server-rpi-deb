@@ -1,0 +1,5 @@
+#!/usr/bin/sh
+rm -rf /x86/xilinx
+#rm -rf /x86/root/Vivado_Lab_Lin_2024.1_0522_2023
+rm -rf /x86/root/Vivado_Lab_Lin_*
+echo "READY."
