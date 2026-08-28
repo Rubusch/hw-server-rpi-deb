@@ -1,0 +1,7 @@
+#!/usr/bin/sh -x
+cd /x86/root
+tar xf Vivado_Lab_Lin_*.tar
+/usr/sbin/chroot /x86 qemu-x86_64-static /bin/bash -c "/root/Vivado_Lab_Lin_*/xsetup -a XilinxEULA,3rdPartyEULA -b Install -c /root/install_config.txt -l /xilinx &> vivado_install.log"
+rm -f /x86/root/Vivado_Lab_Lin_*.tar
+systemctl daemon-reload
+echo "READY."
