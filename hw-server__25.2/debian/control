@@ -1,0 +1,13 @@
+Source: hw-server
+Maintainer: Lothar Rubusch <l.rubusch@gmail.com>
+Section: misc
+Priority: optional
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13)
+
+Package: hw-server
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: xilinx jtag server
+ Installs the AMD/Xilnix hw-server.
+

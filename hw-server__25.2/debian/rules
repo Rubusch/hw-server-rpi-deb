@@ -1,0 +1,8 @@
+#!/usr/bin/make -f
+%:
+	dh $@
+
+# the payload is a 2GB+ already-compressed Xilinx installer tarball;
+# compressing it again buys nothing and OOM-kills dpkg-deb on a 1GB-RAM RPi
+override_dh_builddeb:
+	dh_builddeb -- -Znone
